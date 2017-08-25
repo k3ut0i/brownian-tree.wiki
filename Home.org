@@ -1,0 +1,3 @@
+* Welcome to the brownian-tree wiki!
+Stub
+To be completed after a few Gif versions of trails generation are rendered
